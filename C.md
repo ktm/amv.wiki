@@ -1,6 +1,7 @@
 The github repo has been updated. Java gone. We have now a rudimentary engine which can execute a model having a start event, an end event, and a single connector between the two. Here are the design challenges directly ahead:
 
 **State management**
+
 The plan is to have a single collection of name/value pairs, shared among all of the executing processes. We need a container for this and we need the ability to post updates from processes. Need application-wide read access to same. Also need to catch events from within a process.
 
 **Scriptable APIs**
