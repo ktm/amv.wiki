@@ -12,8 +12,6 @@ We need the ability to call a C++ method from within a process.
 
 We have process behaviors which do things like 'read location and heading every X seconds'.
 
-**DevOps challenges**
-
 **Testing**
 
 Currently using an app with hard-wired test invocations; we're not doing anything xUnit. Working so far; hopefully it will scale up.
