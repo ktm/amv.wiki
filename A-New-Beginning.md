@@ -1,4 +1,4 @@
-The github repo has been updated. Java gone. We have now a rudimentary engine which can execute a model having a start event, an end event, and a single connector between the two. Here are the design challenges directly ahead:
+The github repo has been updated. C++ in, java out. We have now a rudimentary engine which can execute a model having a start event, an end event, and a single connector between the two. Here are the design challenges directly ahead:
 
 **State management**
 
