@@ -14,6 +14,7 @@ This is a simple idea and the execution was simple, too.  The name/value pairs a
 [Here is the test](https://github.com/ktm/amv/blob/master/test/ContextTest.hxx)
 
 
+I do not know how to handle the case where a read was requested for a value which does not exist.  I was returning nullptr, but this broke something.  Returning an empty string literal is a hack-around.  Hopefully I can get some guidance from the [Core C++ Guidelines.](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)
 >     string read(string name) {
         std::lock_guard<std::mutex> data_lock(data_mutex);
         NameValuePairPtr npp = find(name);
