@@ -12,3 +12,13 @@ This is a simple idea and the execution was simple, too.  The name/value pairs a
 [Here is the implementation](https://github.com/ktm/amv/blob/master/src/model/context.hxx)
 
 [Here is the test](https://github.com/ktm/amv/blob/master/test/ContextTest.hxx)
+
+
+>     string read(string name) {
+        std::lock_guard<std::mutex> data_lock(data_mutex);
+        NameValuePairPtr npp = find(name);
+        if (npp != nullptr) {
+            return npp->second;
+        }
+        return "";
+    }
